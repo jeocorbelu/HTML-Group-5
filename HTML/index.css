@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+.member {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.member h2 {
+  color: #333;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 10px;
+}
+.category {
+  margin-bottom: 15px;
+}
+.category h3 {
+  color: #555;
+  margin-bottom: 5px;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+li {
+  margin-bottom: 5px;
+}
+img {
+  max-width: 150px;
+  border-radius: 8px;
+}
